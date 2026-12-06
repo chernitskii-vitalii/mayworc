@@ -1,0 +1,89 @@
+@media (forced-colors: active) {
+  * {
+    forced-color-adjust: none;
+  }
+}
+body{
+    background-color:cornflowerblue;
+    color:greenyellow;
+}
+.foto,.foto2,.foto3{
+    height: 250px;
+    width: 300px;
+border:8px solid darkslategrey;
+border-radius: 25px;
+box-shadow: 0 0 30px floralwhite;
+Transition:3s;
+}
+
+
+.cars{
+    display: flex;
+    flex-direction: row;
+   gap:10px;
+}
+.card{
+    display: flex;
+     flex-direction: column;
+     gap:15px;
+      background:url(https://pohcdn.com/sites/default/files/styles/node__blog_post__bp_banner/public/2021-11/Chuysky-tract.jpeg);
+        background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+      color:black;
+      border-radius:24px;
+      border:5px solid black;
+      transition:5s;
+      padding: 15px;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+h1{
+    text-align: center;
+}
+nav{
+    display: flex;
+     flex-direction: column;
+     gap:15px;
+transform:translateY(-40);
+}
+nav a{
+    color:greenyellow;
+    font-size:25px;
+}
+.practic1{
+   background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2IoLhcvX-tXrnxzMiWa3zAtpkYuygO7nKQratAUPzsCIvW3L7Or6u6vU&s=10);
+  background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:rgb(243, 232, 232);
+}
+.bak{
+    display: flex;
+    flex-direction: column;
+    gap:17px;
+    color:gold;
+    font-family:monospace;
+
+}
+.fotocosmo1,
+.fotocosmo2,
+.fotocosmo3{
+    height: 250px;
+    width: 300px;
+    border: 4px solid white;
+    border-radius: 25px;
+    box-shadow:0 0 30px red
+}
+.kardcosmos1,
+.kardcosmos2,
+.kardcosmos3{
+  background-color:black;
+  border:4px solid gold;
+  border-radius:24px;
+  padding:10px;
+   display: flex;
+    flex-direction: column;
+    gap:17px; 
+    }
